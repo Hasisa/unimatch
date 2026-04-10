@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniMatch | AI Admissions Assistant</title>
+    <meta
+      name="description"
+      content="UniMatch helps universities evaluate applications faster and more consistently with AI-powered scoring and decision support."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="UniMatch home">
+          <span class="brand-mark">U</span>
+          <span class="brand-text">UniMatch</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#solution">Solution</a>
+          <a href="#features">Features</a>
+          <a href="#market">Market</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            aria-pressed="false"
+          >
+            <span class="theme-toggle-track">
+              <span class="theme-toggle-thumb"></span>
+            </span>
+            <span class="theme-toggle-label">Dark mode</span>
+          </button>
+          <a class="button button-secondary" href="#contact">Request Demo</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Trusted AI for modern admissions teams</p>
+            <h1>AI-Powered University Admissions Assistant</h1>
+            <p class="hero-text">
+              Evaluate applications in seconds with structured, fair, and
+              scalable AI decision support.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contact">Request Demo</a>
+              <a class="button button-ghost" href="mailto:hello@unimatch.ai"
+                >Contact Us</a
+              >
+            </div>
+            <ul class="hero-metrics" aria-label="Key metrics">
+              <li>
+                <strong>100,000+</strong>
+                <span>applications supported per cycle</span>
+              </li>
+              <li>
+                <strong>15 min → seconds</strong>
+                <span>review acceleration per applicant</span>
+              </li>
+              <li>
+                <strong>Structured outputs</strong>
+                <span>for consistent officer decisions</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="hero-card hero-score-card">
+              <div class="card-topline">
+                <span>Application Review</span>
+                <span class="status-pill">AI assisted</span>
+              </div>
+              <h2>Applicant Snapshot</h2>
+              <div class="score-grid">
+                <div>
+                  <span>Essay quality</span>
+                  <strong>91</strong>
+                </div>
+                <div>
+                  <span>Academic fit</span>
+                  <strong>88</strong>
+                </div>
+                <div>
+                  <span>Leadership</span>
+                  <strong>84</strong>
+                </div>
+                <div>
+                  <span>Context score</span>
+                  <strong>89</strong>
+                </div>
+              </div>
+              <div class="insight-panel">
+                <p>Decision support summary</p>
+                <ul>
+                  <li>Strong STEM alignment and sustained leadership.</li>
+                  <li>Essay shows high clarity and motivation.</li>
+                  <li>Flagged for officer review: transcript gap in year two.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-grid problem" id="problem">
+          <div class="section-heading reveal">
+            <p class="eyebrow">The problem</p>
+            <h2>Admissions teams are overloaded by volume and inconsistency</h2>
+            <p>
+              Traditional review models break down when institutions need speed,
+              fairness, and traceable decision support at scale.
+            </p>
+          </div>
+          <div class="problem-grid">
+            <article class="info-card reveal">
+              <strong>10,000 to 100,000+</strong>
+              <p>Applications arrive in compressed review windows each cycle.</p>
+            </article>
+            <article class="info-card reveal">
+              <strong>15+ minutes</strong>
+              <p>Manual review time per application slows down the entire team.</p>
+            </article>
+            <article class="info-card reveal">
+              <strong>Bias and fatigue</strong>
+              <p>
+                Human-only evaluation becomes less consistent as workload rises.
+              </p>
+            </article>
+            <article class="info-card reveal">
+              <strong>Limited scalability</strong>
+              <p>
+                Existing processes cannot expand easily across programs or
+                regions.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section solution" id="solution">
+          <div class="section-heading narrow reveal">
+            <p class="eyebrow">The solution</p>
+            <h2>UniMatch gives admissions officers structured AI support</h2>
+            <p>
+              UniMatch analyzes essays, transcripts, and student profiles in
+              seconds, generates scoring and insights, and keeps final judgment
+              with admissions professionals.
+            </p>
+          </div>
+          <div class="solution-layout">
+            <div class="workflow-card reveal">
+              <p class="workflow-label">Simple workflow</p>
+              <div class="workflow">
+                <div class="workflow-step">
+                  <span>Input</span>
+                  <strong>Essays, transcripts, extracurriculars</strong>
+                </div>
+                <div class="workflow-arrow" aria-hidden="true"></div>
+                <div class="workflow-step">
+                  <span>AI Analysis</span>
+                  <strong>Pattern extraction and context review</strong>
+                </div>
+                <div class="workflow-arrow" aria-hidden="true"></div>
+                <div class="workflow-step">
+                  <span>Scoring</span>
+                  <strong>Structured rubrics and ranking signals</strong>
+                </div>
+                <div class="workflow-arrow" aria-hidden="true"></div>
+                <div class="workflow-step">
+                  <span>Decision Support</span>
+                  <strong>Officer-facing summaries and flags</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section evaluation" id="evaluation">
+          <div class="section-heading narrow reveal">
+            <p class="eyebrow">AI evaluation</p>
+            <h2>See how a student application is assessed</h2>
+            <p>
+              This MVP includes a live evaluation endpoint and a built-in demo
+              mode, so universities and investors can understand the output even
+              before a backend key is configured.
+            </p>
+          </div>
+          <div class="evaluation-layout">
+            <form class="evaluation-form reveal" id="evaluation-form">
+              <div class="form-grid">
+                <label>
+                  Student name
+                  <input
+                    type="text"
+                    name="studentName"
+                    value="Amina Rahimova"
+                    required
+                  />
+                </label>
+                <label>
+                  Intended major
+                  <input
+                    type="text"
+                    name="intendedMajor"
+                    value="Computer Science"
+                    required
+                  />
+                </label>
+                <label>
+                  GPA
+                  <input
+                    type="text"
+                    name="gpa"
+                    value="3.87/4.0"
+                    required
+                  />
+                </label>
+                <label>
+                  Language
+                  <input type="text" name="language" value="English" />
+                </label>
+              </div>
+              <label>
+                Academic record
+                <textarea name="academics" rows="4" required>IB Diploma candidate with HL Math AA, Physics, and Computer Science. Consistent top 10% performance. Founded peer tutoring sessions for mathematics and coding.</textarea>
+              </label>
+              <label>
+                Essay summary
+                <textarea name="essay" rows="5" required>Personal essay describes growing up between rural and urban school systems, using coding to build a scholarship-matching tool for underrepresented students, and connecting academic ambition with public service.</textarea>
+              </label>
+              <label>
+                Extracurricular activities
+                <textarea name="extracurriculars" rows="4" required>Robotics team captain, debate finalist, volunteer STEM mentor for middle-school girls, part-time library assistant, organized a local coding workshop with 120 participants.</textarea>
+              </label>
+              <div class="evaluation-actions">
+                <button class="button button-primary" type="submit">
+                  Run AI Evaluation
+                </button>
+                <button class="button button-ghost" type="button" id="demo-fill">
+                  Load Another Demo
+                </button>
+              </div>
+              <p class="form-note">
+                Real evaluations call the backend endpoint. If no server API key
+                is configured, the page falls back to a deterministic demo
+                result.
+              </p>
+            </form>
+
+            <div class="evaluation-output reveal" id="evaluation-output">
+              <div class="output-header">
+                <div>
+                  <p class="workflow-label">Evaluation result</p>
+                  <h3 id="result-student">Amina Rahimova</h3>
+                </div>
+                <span class="status-pill" id="result-mode">Demo mode</span>
+              </div>
+
+              <div class="result-score-grid">
+                <article>
+                  <span>Academic fit</span>
+                  <strong id="score-academic">88</strong>
+                </article>
+                <article>
+                  <span>Essay quality</span>
+                  <strong id="score-essay">91</strong>
+                </article>
+                <article>
+                  <span>Extracurricular impact</span>
+                  <strong id="score-extra">86</strong>
+                </article>
+                <article>
+                  <span>Overall score</span>
+                  <strong id="score-overall">89</strong>
+                </article>
+              </div>
+
+              <div class="result-columns">
+                <article class="result-panel">
+                  <p>Decision recommendation</p>
+                  <strong id="result-decision">Recommend interview</strong>
+                  <span id="result-confidence">Confidence: 0.84</span>
+                </article>
+                <article class="result-panel">
+                  <p>Fairness check</p>
+                  <strong id="result-fairness">No high-risk fairness flags</strong>
+                  <span id="result-fairness-detail">Context-aware review preserved socioeconomic indicators as supporting context only.</span>
+                </article>
+              </div>
+
+              <div class="result-section">
+                <p>Structured summary</p>
+                <ul id="result-summary">
+                  <li>Strong quantitative preparation for a technical program.</li>
+                  <li>Essay connects personal context to practical initiative.</li>
+                  <li>Leadership profile shows sustained community contribution.</li>
+                </ul>
+              </div>
+
+              <div class="result-section">
+                <p>Officer review flags</p>
+                <ul id="result-flags">
+                  <li>Validate transcript equivalency for international curriculum.</li>
+                  <li>Review scholarship or access context alongside academic trajectory.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section features" id="features">
+          <div class="section-heading narrow reveal">
+            <p class="eyebrow">Capabilities</p>
+            <h2>Built for trusted evaluation in higher education</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <h3>Essay and document analysis</h3>
+              <p>
+                Extracts themes, writing quality, academic indicators, and
+                contextual signals from application materials.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Automated scoring system</h3>
+              <p>
+                Generates rubric-based scoring and prioritization for large
+                applicant pools.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Multilingual support</h3>
+              <p>
+                Reviews student materials across multiple languages for
+                international admissions workflows.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Fairness controls</h3>
+              <p>
+                Bias reduction guardrails and audit-friendly outputs strengthen
+                institutional confidence.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>API-based integration</h3>
+              <p>
+                Connects with university systems, application portals, and
+                downstream CRM workflows.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Decision traceability</h3>
+              <p>
+                Produces structured reasoning summaries that simplify review and
+                governance.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section market" id="market">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Market opportunity</p>
+            <h2>Higher education is ready for AI-native admissions workflows</h2>
+          </div>
+          <div class="market-layout">
+            <article class="market-card reveal">
+              <strong>$7B+ TAM</strong>
+              <p>Global AI in education market opportunity with admissions as a high-value wedge.</p>
+            </article>
+            <article class="market-card reveal">
+              <strong>Automation demand</strong>
+              <p>Institutions need to reduce administrative burden while improving consistency.</p>
+            </article>
+            <article class="market-card reveal">
+              <strong>Expansion potential</strong>
+              <p>Early market conditions create room for pilots, regional growth, and platform scale.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section competitors" id="competitors">
+          <div class="section-heading narrow reveal">
+            <p class="eyebrow">Competitive position</p>
+            <h2>UniMatch evaluates applications, not just submissions</h2>
+          </div>
+          <div class="comparison-table reveal" role="table" aria-label="Competitor comparison">
+            <div class="comparison-row comparison-head" role="row">
+              <span role="columnheader">Category</span>
+              <span role="columnheader">Primary function</span>
+              <span role="columnheader">AI-driven evaluation</span>
+            </div>
+            <div class="comparison-row" role="row">
+              <span role="cell">Traditional systems</span>
+              <span role="cell">Manual review workflows</span>
+              <span role="cell">Low</span>
+            </div>
+            <div class="comparison-row" role="row">
+              <span role="cell">Common App / UCAS</span>
+              <span role="cell">Application submission</span>
+              <span role="cell">Limited</span>
+            </div>
+            <div class="comparison-row" role="row">
+              <span role="cell">Slate / Salesforce</span>
+              <span role="cell">CRM and enrollment operations</span>
+              <span role="cell">Partial</span>
+            </div>
+            <div class="comparison-row comparison-row-highlight" role="row">
+              <span role="cell">UniMatch</span>
+              <span role="cell">Full AI application evaluation and decision support</span>
+              <span role="cell">High</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section roadmap" id="roadmap">
+          <div class="section-heading narrow reveal">
+            <p class="eyebrow">Roadmap</p>
+            <h2>Focused path from pilot to global rollout</h2>
+          </div>
+          <div class="roadmap-track">
+            <article class="roadmap-step reveal">
+              <span>01</span>
+              <h3>Build MVP AI system</h3>
+              <p>Create the core scoring engine, review dashboard, and integration layer.</p>
+            </article>
+            <article class="roadmap-step reveal">
+              <span>02</span>
+              <h3>Pilot with universities</h3>
+              <p>Validate fairness, workflow fit, and decision support quality with early partners.</p>
+            </article>
+            <article class="roadmap-step reveal">
+              <span>03</span>
+              <h3>Scale globally</h3>
+              <p>Expand across regions, institutions, and education departments with localized support.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section cta" id="contact">
+          <div class="cta-panel reveal">
+            <div class="cta-copy">
+              <p class="eyebrow">Start the conversation</p>
+              <h2>Let’s transform university admissions with AI</h2>
+              <p>
+                UniMatch is designed to help institutions move faster, review
+                more consistently, and launch pilot programs with confidence.
+              </p>
+              <a class="button button-primary" href="mailto:hello@unimatch.ai"
+                >Email hello@unimatch.ai</a
+              >
+            </div>
+            <form class="contact-form" action="mailto:hello@unimatch.ai" method="post" enctype="text/plain">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Admissions lead" required />
+              </label>
+              <label>
+                Work email
+                <input type="email" name="email" placeholder="name@university.edu" required />
+              </label>
+              <label>
+                Institution
+                <input type="text" name="institution" placeholder="University name" />
+              </label>
+              <label>
+                Message
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Tell us about your admissions workflow and pilot interest."
+                ></textarea>
+              </label>
+              <button class="button button-primary button-full" type="submit">
+                Request Demo
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

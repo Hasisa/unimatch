@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: unimatch-mvp
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: npm start
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: OPENROUTER_MODEL
+        value: openai/gpt-oss-120b:free
+      - key: OPENROUTER_API_KEY
+        sync: false
